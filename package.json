@@ -1,0 +1,13 @@
+{
+    "name": "joi-validation-examples",
+    "version": "1.0.0",
+    "description": "Exemplos práticos de validação com Joi usando ESM",
+    "type": "module",
+    "main": "src/index.js",
+    "scripts": {
+        "start": "node src/index.js"
+    },
+    "dependencies": {
+        "joi": "^17.12.1"
+    }
+}
